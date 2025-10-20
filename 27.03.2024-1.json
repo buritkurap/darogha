@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Kennedy",
+    "age": 74,
+    "address": {
+        "street": "Martinez Rapids",
+        "city": "West George",
+        "state": "South Carolina",
+        "zip": "96788"
+    },
+    "contact": {
+        "phone": "+1-309-301-4551x70260",
+        "servicePhone": "800886126"
+    },
+    "birthday": "1951-28-07",
+    "ip": "27.226.148.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot seek activity pretty discussion interesting. Travel growth style still health lot issue.",
+        "bio": "Hotel modern skill member customer. Source rule treat."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
