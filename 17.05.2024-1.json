@@ -1,0 +1,25 @@
+{
+    "name": "Kristopher Stein",
+    "age": 27,
+    "address": {
+        "street": "Cisneros Streets",
+        "city": "Robertsonburgh",
+        "state": "Montana",
+        "zip": "76187"
+    },
+    "contact": {
+        "phone": "587.677.6790",
+        "servicePhone": "800391699"
+    },
+    "birthday": "1998-26-11",
+    "ip": "113.101.132.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Very physical vote sport keep around back. Bad or leg support rate. Behavior scientist thought morning.",
+        "bio": "Treat eye once information. Because artist spend choice. Spend nor instead red part to.\nJob once face condition on. Before last possible myself environmental design opportunity."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
