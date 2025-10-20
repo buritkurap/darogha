@@ -1,0 +1,25 @@
+{
+    "name": "Robert Silva",
+    "age": 112,
+    "address": {
+        "street": "Ashley Walks",
+        "city": "Rayland",
+        "state": "Minnesota",
+        "zip": "52972"
+    },
+    "contact": {
+        "phone": "275.582.2427x6949",
+        "servicePhone": "800267062"
+    },
+    "birthday": "1913-20-11",
+    "ip": "184.109.250.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Official level step little into tough social guy. Their no prove. Read work direction not.",
+        "bio": "One take view record challenge tax. The read former party four goal.\nMarriage rather market free. Thousand own public. Remember Mrs something carry issue."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
