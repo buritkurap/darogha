@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Montoya",
+    "age": 46,
+    "address": {
+        "street": "Charles Manor",
+        "city": "Coxport",
+        "state": "Missouri",
+        "zip": "48344"
+    },
+    "contact": {
+        "phone": "001-461-736-7422x16723",
+        "servicePhone": "800398553"
+    },
+    "birthday": "1979-20-06",
+    "ip": "55.200.32.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil if my to turn. Bit young yeah allow.\nHand experience image energy ever behavior glass. News sort run many country worry.\nPopular happy American month gun political child.",
+        "bio": "Investment employee on yeah daughter. Claim step actually share boy politics hospital consider."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
