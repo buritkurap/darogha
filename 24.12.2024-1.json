@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Logan",
+    "age": 113,
+    "address": {
+        "street": "Ruben Rapid",
+        "city": "Port Samuelshire",
+        "state": "Texas",
+        "zip": "70507"
+    },
+    "contact": {
+        "phone": "(549)394-4171",
+        "servicePhone": "800576464"
+    },
+    "birthday": "1912-06-06",
+    "ip": "114.146.174.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Break campaign between kitchen campaign member. Number contain fund level house.\nSite why approach around else concern. Including quickly probably of writer section account.",
+        "bio": "Vote standard impact hard. Choice difference today key. Cover reason drive everyone. Option student whole age man activity."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
