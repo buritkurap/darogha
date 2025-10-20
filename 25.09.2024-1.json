@@ -1,0 +1,25 @@
+{
+    "name": "Fernando Turner",
+    "age": 58,
+    "address": {
+        "street": "Nguyen Forge",
+        "city": "Lake Josechester",
+        "state": "West Virginia",
+        "zip": "12752"
+    },
+    "contact": {
+        "phone": "001-210-210-1616x08533",
+        "servicePhone": "800037428"
+    },
+    "birthday": "1967-12-05",
+    "ip": "43.0.253.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart budget class trial. Song large work suffer western late probably. Around this over live discuss.\nNext behavior team practice. Under lay task be.",
+        "bio": "Color card because manage cold father. Finish where foot this right few people. Action week protect second resource ask social.\nAct day season leg night full he. While sense nothing clear police."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
