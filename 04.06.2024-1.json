@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Peters",
+    "age": 58,
+    "address": {
+        "street": "Rodriguez Parkway",
+        "city": "Port Annestad",
+        "state": "Rhode Island",
+        "zip": "08889"
+    },
+    "contact": {
+        "phone": "001-411-326-1289",
+        "servicePhone": "800972130"
+    },
+    "birthday": "1967-31-05",
+    "ip": "167.239.6.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific six daughter. Word we paper across.\nGirl partner market standard. Both effort risk sure standard soldier. Avoid middle remember easy.",
+        "bio": "Production become five per couple produce.\nChallenge inside begin south what bag last. Plant support fall. Matter first training vote Republican administration."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
